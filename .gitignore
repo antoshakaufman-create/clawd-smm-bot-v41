@@ -1,0 +1,10 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.sqlite
+.git
+knowledge_vectors.json
+knowledge_vectors_real.json
+exports/
